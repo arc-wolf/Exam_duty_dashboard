@@ -1351,14 +1351,7 @@ def main():
     if source == "SharePoint URL":
 
         default_url = (
-            "https://amritauniv-my.sharepoint.com/"
-            ":x:/r/personal/amalkumarak_am_amrita_edu/"
-            "_layouts/15/Doc.aspx?"
-            "sourcedoc=%7BE26F4808-9436-4194-BED0-0E4CE5311287%7D"
-            "&file=1.%20Invigilation%20duty-Midterm%20Aug%2013"
-            "%20-21-2026%20w%201.xlsx"
-            "&action=default"
-            "&mobileredirect=true"
+            
         )
 
         url = st.sidebar.text_area(
